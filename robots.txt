@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://elaborate-treacle-43e0c9.netlify.app/sitemap.xml
